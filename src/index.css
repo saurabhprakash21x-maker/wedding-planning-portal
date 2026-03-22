@@ -1,0 +1,66 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --font-heading: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --color-rose-gold: #C9956C;
+  --color-taupe: #8B7355;
+  --color-blush: #E8D5C4;
+  --color-sage: #6B9E78;
+  --color-warm-white: #FDFAF7;
+  --color-warm-black: #2D2926;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-body);
+  background-color: var(--color-warm-white);
+  color: var(--color-warm-black);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1ede9;
+}
+::-webkit-scrollbar-thumb {
+  background: #C9956C;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b07d55;
+}
+
+/* Page transitions */
+.page-enter {
+  opacity: 0;
+  transform: translateY(8px);
+}
+.page-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 300ms ease, transform 300ms ease;
+}
+
+/* Mantine overrides */
+.mantine-NavLink-root[data-active] {
+  background: linear-gradient(135deg, rgba(201, 149, 108, 0.15), rgba(232, 213, 196, 0.2)) !important;
+  color: #C9956C !important;
+  font-weight: 600;
+}
+
+.mantine-NavLink-root:hover {
+  background: rgba(201, 149, 108, 0.08) !important;
+}
